@@ -1,0 +1,1 @@
+use CLIP feamework to cross-modal hashing retrieval
